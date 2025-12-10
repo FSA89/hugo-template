@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@davidsneighbour/release-config": "2024.3.46",
-    "@davidsneighbour/tools": "2024.3.46"
+    "@davidsneighbour/tools": "2025.3.8"
   },
   "scripts": {
     "deploy": "cd exampleSite && hugo",
